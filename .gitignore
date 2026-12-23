@@ -1,0 +1,22 @@
+# Berkas sistem
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
+
+# Hasil render besar
+*.mp4
+*.mov
+*.mkv
+*.wav
+*.mp3
+render/
+output/
+
+# Berkas sementara
+tmp/
+*.tmp
+*.log
