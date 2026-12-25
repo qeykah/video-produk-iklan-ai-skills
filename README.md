@@ -62,3 +62,11 @@ Pengguna tetap wajib membaca lisensi asli bila suatu hari memakai kode dari proy
 - Repositori ini tidak menjamin penjualan dan jangkauan dan konversi.
 - Hasil AI wajib diperiksa manusia sebelum tayang.
 - Aturan platform dan hukum iklan dapat berubah dan wajib dicek ulang saat publikasi.
+
+## Pendukung animasi visual dan produksi video 3D
+
+Repo ini sekarang punya `panduan/pendukung-animasi-visual-3d.md`.
+Panduan itu adaptasi metode anime.js dan react-spring dan PixiJS dan p5.js dan D3 untuk presentasi produk terasa premium dan berdimensi.
+Panduan membantu agent memilih library untuk gerakan halus dan partikel dan simulasi dan visual data dan lapisan kedalaman pseudo 3D.
+Kode repo asing tidak dijalankan dan tidak disalin.
+Lisensi tiap library wajib dicek ulang sebelum dipakai.

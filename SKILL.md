@@ -67,3 +67,13 @@ Tulis On-Page dan Off-Page dan Technical dan Local dan Content secara terpisah.
 - Jelaskan istilah teknis dengan contoh sederhana.
 - Beri keterangan lengkap dan jangan menjawab sepotong.
 - Bedakan draf dan hasil uji dan hasil yang sudah tayang.
+
+## Pendukung animasi visual dan produksi video 3D
+
+Baca `panduan/pendukung-animasi-visual-3d.md` bila tugas butuh gerakan halus atau partikel atau lapisan kedalaman pseudo 3D atau simulasi atau visual data.
+Fokus repo ini adalah presentasi produk terasa premium dan berdimensi.
+Urutan pilihan awalnya adalah PixiJS lalu anime.js lalu react-spring.
+Kelima library pendukungnya adalah anime.js dan react-spring dan PixiJS dan p5.js dan D3.
+Library itu bukan mesin model 3D sejati dan agent wajib jujur soal batas pseudo 3D.
+Jangan menjalankan atau menyalin kode repo asing dan cek lisensi sebelum memakai library.
+Produk asli tidak boleh diubah bentuk warna atau kemampuannya oleh efek. Klaim iklan wajib bisa dibuktikan.
